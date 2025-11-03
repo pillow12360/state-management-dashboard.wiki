@@ -16,3 +16,14 @@ API: window.parent.postMessage(message, targetOrigin);
 부모(대시보드 페이지)는 자식들이 보낸 메시지를 받기 위해 "이벤트 리스너"를 등록해 둡다.
 
 API: window.addEventListener('message', (event) => { ... });
+
+## 자료
+
+https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/iframe
+
+https://developer.mozilla.org/ko/docs/Web/API/Window/postMessage
+
+https://developer.mozilla.org/ko/docs/Web/API/Window/message_event
+
+
+
