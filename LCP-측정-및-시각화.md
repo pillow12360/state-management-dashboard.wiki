@@ -1,5 +1,7 @@
 [GoogleChrome/web-vitals](https://github.com/GoogleChrome/web-vitals?utm_source=chatgpt.com)
 
+관련 커밋 : [6fc65539ac47f84a26c693e7e19cee1dc31d1082](https://github.com/pillow12360/state-management-dashboard/commit/6fc65539ac47f84a26c693e7e19cee1dc31d1082)
+
 해당 라이브러리를 이용하여 LCP 성능 데이터를 독립된 iframe 별로 측정 후 부모 컴포넌트에서 데이터를 전송 받아 데이터 시각화 하는 방법을 정리
 
 왜 LCP를 수집하는가?
